@@ -1,0 +1,14 @@
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\bin\Debug\net10.0\ReTrain_Day4_Swap.exe
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\bin\Debug\net10.0\ReTrain_Day4_Swap.deps.json
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\bin\Debug\net10.0\ReTrain_Day4_Swap.runtimeconfig.json
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\bin\Debug\net10.0\ReTrain_Day4_Swap.dll
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\bin\Debug\net10.0\ReTrain_Day4_Swap.pdb
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\obj\Debug\net10.0\ReTrain_Day4_Swap.GeneratedMSBuildEditorConfig.editorconfig
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\obj\Debug\net10.0\ReTrain_Day4_Swap.AssemblyInfoInputs.cache
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\obj\Debug\net10.0\ReTrain_Day4_Swap.AssemblyInfo.cs
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\obj\Debug\net10.0\ReTrain_Day4_Swap.csproj.CoreCompileInputs.cache
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\obj\Debug\net10.0\ReTrain_Day4_Swap.dll
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\obj\Debug\net10.0\refint\ReTrain_Day4_Swap.dll
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\obj\Debug\net10.0\ReTrain_Day4_Swap.pdb
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\obj\Debug\net10.0\ReTrain_Day4_Swap.genruntimeconfig.cache
+E:\AccentureTraining\ReTrain_Day4_Swap\ReTrain_Day4_Swap\obj\Debug\net10.0\ref\ReTrain_Day4_Swap.dll
