@@ -1,0 +1,14 @@
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\bin\Debug\net10.0\BikeRentals.cs.exe
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\bin\Debug\net10.0\BikeRentals.cs.deps.json
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\bin\Debug\net10.0\BikeRentals.cs.runtimeconfig.json
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\bin\Debug\net10.0\BikeRentals.cs.dll
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\bin\Debug\net10.0\BikeRentals.cs.pdb
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\obj\Debug\net10.0\BikeRentals.cs.GeneratedMSBuildEditorConfig.editorconfig
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\obj\Debug\net10.0\BikeRentals.cs.AssemblyInfoInputs.cache
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\obj\Debug\net10.0\BikeRentals.cs.AssemblyInfo.cs
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\obj\Debug\net10.0\BikeRentals.cs.csproj.CoreCompileInputs.cache
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\obj\Debug\net10.0\BikeRentals.cs.dll
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\obj\Debug\net10.0\refint\BikeRentals.cs.dll
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\obj\Debug\net10.0\BikeRentals.cs.pdb
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\obj\Debug\net10.0\BikeRentals.cs.genruntimeconfig.cache
+E:\AccentureTraining\BikeRentals.cs\BikeRentals.cs\obj\Debug\net10.0\ref\BikeRentals.cs.dll
